@@ -1,0 +1,176 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bekatingiz",
+        "description": "Yandex Xaritalarda bekatni oching, «Ulashish»ni bosing va havolani shu yerga qo'ying.",
+        "data": {
+          "link": "Bekat havolasi"
+        }
+      },
+      "lines": {
+        "title": "Avtobuslar",
+        "data": {
+          "name": "Nomi",
+          "lines": "Qaysi avtobuslar ko'rsatilsin"
+        }
+      }
+    },
+    "error": {
+      "not_a_stop": "Bu Yandex Xaritalardagi bekat havolasi emas.",
+      "cannot_connect": "Yandex Xaritalar bu bekatni qaytarmadi. Havolani tekshiring yoki birozdan keyin urinib ko'ring.",
+      "already_added": "Bu bekat allaqachon qo'shilgan.",
+      "no_lines": "Bu bekatda avtobus topilmadi.",
+      "choose_one": "Kamida bittasini tanlang."
+    }
+  },
+  "config_subentries": {
+    "stop": {
+      "entry_type": "Bekat",
+      "initiate_flow": {
+        "user": "Bekat qo'shish",
+        "reconfigure": "Bekatni o'zgartirish"
+      },
+      "step": {
+        "user": {
+          "title": "Bekatingiz",
+          "description": "Yandex Xaritalarda bekatni oching, «Ulashish»ni bosing va havolani shu yerga qo'ying.",
+          "data": {
+            "link": "Bekat havolasi"
+          }
+        },
+        "lines": {
+          "title": "Avtobuslar",
+          "data": {
+            "name": "Nomi",
+            "lines": "Qaysi avtobuslar ko'rsatilsin"
+          }
+        },
+        "reconfigure": {
+          "title": "Avtobuslar",
+          "data": {
+            "name": "Nomi",
+            "lines": "Qaysi avtobuslar ko'rsatilsin"
+          }
+        }
+      },
+      "error": {
+        "not_a_stop": "Bu Yandex Xaritalardagi bekat havolasi emas.",
+        "cannot_connect": "Yandex Xaritalar bu bekatni qaytarmadi. Havolani tekshiring yoki birozdan keyin urinib ko'ring.",
+        "already_added": "Bu bekat allaqachon qo'shilgan.",
+        "no_lines": "Bu bekatda avtobus topilmadi.",
+        "choose_one": "Kamida bittasini tanlang."
+      },
+      "abort": {
+        "reconfigure_successful": "Saqlandi."
+      }
+    },
+    "reminder": {
+      "entry_type": "Eslatma",
+      "initiate_flow": {
+        "user": "Eslatma qo'shish",
+        "reconfigure": "Eslatmani o'zgartirish"
+      },
+      "step": {
+        "user": {
+          "title": "Eslatma",
+          "description": "Eslatma tanlangan qurilmalarda chiqadi. Brauzer yoki planshet ro'yxatda bo'lmasa, unda Home Assistant'ni oching yoki sahifani yangilang va qaytadan boshlang.",
+          "data": {
+            "route": "Bekat va avtobus",
+            "days": "Kunlar",
+            "start": "Soatdan",
+            "end": "Soatgacha",
+            "before": "Kelishidan necha daqiqa oldin",
+            "targets": "Qayerdan chiqsin",
+            "wake_entity": "Planshet ekrani",
+            "fallback": "Ekran ochiq bo'lmasa, telefon",
+            "language": "Eslatma tili"
+          },
+          "data_description": {
+            "targets": "🖥 ochiq brauzer yoki planshet, 📱 telefonga bildirishnoma, 🔊 karnay (faqat ovoz)",
+            "wake_entity": "Ixtiyoriy. Planshet ekranini yoqadigan element, agar sizda bo'lsa.",
+            "fallback": "Tanlangan ekranda Home Assistant yopiq bo'lsa, bildirishnoma shu telefonga keladi."
+          }
+        },
+        "reconfigure": {
+          "title": "Eslatma",
+          "description": "Eslatma tanlangan qurilmalarda chiqadi. Brauzer yoki planshet ro'yxatda bo'lmasa, unda Home Assistant'ni oching yoki sahifani yangilang va qaytadan boshlang.",
+          "data": {
+            "route": "Bekat va avtobus",
+            "days": "Kunlar",
+            "start": "Soatdan",
+            "end": "Soatgacha",
+            "before": "Kelishidan necha daqiqa oldin",
+            "targets": "Qayerdan chiqsin",
+            "wake_entity": "Planshet ekrani",
+            "fallback": "Ekran ochiq bo'lmasa, telefon",
+            "language": "Eslatma tili"
+          },
+          "data_description": {
+            "targets": "🖥 ochiq brauzer yoki planshet, 📱 telefonga bildirishnoma, 🔊 karnay (faqat ovoz)",
+            "wake_entity": "Ixtiyoriy. Planshet ekranini yoqadigan element, agar sizda bo'lsa.",
+            "fallback": "Tanlangan ekranda Home Assistant yopiq bo'lsa, bildirishnoma shu telefonga keladi."
+          }
+        }
+      },
+      "error": {
+        "choose_one": "Kamida bittasini tanlang.",
+        "end_before_start": "Tugash vaqti boshlanishidan keyin bo'lishi kerak."
+      },
+      "abort": {
+        "no_routes": "Hozir avtobuslar ko'rinmayapti. Bekat qo'shing yoki keyinroq urinib ko'ring.",
+        "no_devices": "Hali qurilma yo'q. Shu sahifani yangilang (F5) va qayta urinib ko'ring.",
+        "not_loaded": "Integratsiya hali yuklanmadi. Bir daqiqadan keyin urinib ko'ring.",
+        "reconfigure_successful": "Saqlandi."
+      }
+    }
+  },
+  "selector": {
+    "weekday": {
+      "options": {
+        "mon": "Dushanba",
+        "tue": "Seshanba",
+        "wed": "Chorshanba",
+        "thu": "Payshanba",
+        "fri": "Juma",
+        "sat": "Shanba",
+        "sun": "Yakshanba"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "stop": {
+        "name": "Eng yaqin kelish"
+      },
+      "line": {
+        "name": "Keyingi {line}"
+      }
+    },
+    "switch": {
+      "reminder": {
+        "name": "Eslatma"
+      }
+    },
+    "button": {
+      "test": {
+        "name": "Sinash"
+      }
+    },
+    "event": {
+      "event": {
+        "name": "Hodisalar",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "announced": "Eslatildi",
+              "dismissed": "Tushunarli",
+              "wait_next": "Keyingisini kutyapti",
+              "no_answer": "Javob bo'lmadi"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Your stop",
+        "description": "Open the stop in Yandex Maps, press Share and paste the link here.",
+        "data": {
+          "link": "Link to the stop"
+        }
+      },
+      "lines": {
+        "title": "Lines",
+        "data": {
+          "name": "Name",
+          "lines": "Lines to show"
+        }
+      }
+    },
+    "error": {
+      "not_a_stop": "This is not a link to a stop in Yandex Maps.",
+      "cannot_connect": "Yandex Maps did not return this stop. Check the link or try again a little later.",
+      "already_added": "This stop is already added.",
+      "no_lines": "No lines were found at this stop.",
+      "choose_one": "Choose at least one."
+    }
+  },
+  "config_subentries": {
+    "stop": {
+      "entry_type": "Stop",
+      "initiate_flow": {
+        "user": "Add stop",
+        "reconfigure": "Change stop"
+      },
+      "step": {
+        "user": {
+          "title": "Your stop",
+          "description": "Open the stop in Yandex Maps, press Share and paste the link here.",
+          "data": {
+            "link": "Link to the stop"
+          }
+        },
+        "lines": {
+          "title": "Lines",
+          "data": {
+            "name": "Name",
+            "lines": "Lines to show"
+          }
+        },
+        "reconfigure": {
+          "title": "Lines",
+          "data": {
+            "name": "Name",
+            "lines": "Lines to show"
+          }
+        }
+      },
+      "error": {
+        "not_a_stop": "This is not a link to a stop in Yandex Maps.",
+        "cannot_connect": "Yandex Maps did not return this stop. Check the link or try again a little later.",
+        "already_added": "This stop is already added.",
+        "no_lines": "No lines were found at this stop.",
+        "choose_one": "Choose at least one."
+      },
+      "abort": {
+        "reconfigure_successful": "Saved."
+      }
+    },
+    "reminder": {
+      "entry_type": "Reminder",
+      "initiate_flow": {
+        "user": "Add reminder",
+        "reconfigure": "Change reminder"
+      },
+      "step": {
+        "user": {
+          "title": "Reminder",
+          "description": "The reminder appears on the chosen devices. If a browser or tablet is missing in the list, open or refresh Home Assistant on it and start again.",
+          "data": {
+            "route": "Stop and line",
+            "days": "Days",
+            "start": "From",
+            "end": "To",
+            "before": "Minutes before arrival",
+            "targets": "Where to show",
+            "wake_entity": "Tablet display",
+            "fallback": "Phone, if the screen is not open",
+            "language": "Language of the reminder"
+          },
+          "data_description": {
+            "targets": "🖥 open browser or tablet, 📱 phone notification, 🔊 speaker (voice only)",
+            "wake_entity": "Optional. The entity that turns the tablet display on, if your tablet has one.",
+            "fallback": "Gets a notification when Home Assistant is closed on the chosen screen."
+          }
+        },
+        "reconfigure": {
+          "title": "Reminder",
+          "description": "The reminder appears on the chosen devices. If a browser or tablet is missing in the list, open or refresh Home Assistant on it and start again.",
+          "data": {
+            "route": "Stop and line",
+            "days": "Days",
+            "start": "From",
+            "end": "To",
+            "before": "Minutes before arrival",
+            "targets": "Where to show",
+            "wake_entity": "Tablet display",
+            "fallback": "Phone, if the screen is not open",
+            "language": "Language of the reminder"
+          },
+          "data_description": {
+            "targets": "🖥 open browser or tablet, 📱 phone notification, 🔊 speaker (voice only)",
+            "wake_entity": "Optional. The entity that turns the tablet display on, if your tablet has one.",
+            "fallback": "Gets a notification when Home Assistant is closed on the chosen screen."
+          }
+        }
+      },
+      "error": {
+        "choose_one": "Choose at least one.",
+        "end_before_start": "The end must be later than the start."
+      },
+      "abort": {
+        "no_routes": "No lines are available right now. Add a stop or try again later.",
+        "no_devices": "No devices yet. Refresh this page (F5) and try again.",
+        "not_loaded": "The integration is not loaded yet. Try again in a minute.",
+        "reconfigure_successful": "Saved."
+      }
+    }
+  },
+  "selector": {
+    "weekday": {
+      "options": {
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday",
+        "sun": "Sunday"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "stop": {
+        "name": "Next arrival"
+      },
+      "line": {
+        "name": "Next {line}"
+      }
+    },
+    "switch": {
+      "reminder": {
+        "name": "Reminder"
+      }
+    },
+    "button": {
+      "test": {
+        "name": "Test"
+      }
+    },
+    "event": {
+      "event": {
+        "name": "Events",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "announced": "Announced",
+              "dismissed": "Got it",
+              "wait_next": "Waiting for the next",
+              "no_answer": "No answer"
+            }
+          }
+        }
+      }
+    }
+  }
+}

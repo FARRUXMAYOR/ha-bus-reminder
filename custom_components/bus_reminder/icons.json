@@ -1,0 +1,8 @@
+{
+  "entity": {
+    "sensor": { "stop": { "default": "mdi:bus-stop" }, "line": { "default": "mdi:bus-clock" } },
+    "switch": { "reminder": { "default": "mdi:bell-ring", "state": { "off": "mdi:bell-off" } } },
+    "button": { "test": { "default": "mdi:play-circle" } },
+    "event": { "event": { "default": "mdi:bus-alert" } }
+  }
+}
